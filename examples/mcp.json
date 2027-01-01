@@ -1,5 +1,5 @@
 {
   "mcpServers": {
-    "firmion": { "command": "npx", "args": ["-y", "github:firmion-labs/firmion-mcp#v0.1.0"] }
+    "firmion": { "command": "npx", "args": ["-y", "github:firmion-labs/firmion-mcp#v0.1.1"] }
   }
 }

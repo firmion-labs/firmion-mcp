@@ -11,7 +11,7 @@ You need Node.js 22.18 or newer. Put this in the MCP config of your client:
 ```json
 {
   "mcpServers": {
-    "firmion": { "command": "npx", "args": ["-y", "github:firmion-labs/firmion-mcp#v0.1.0"] }
+    "firmion": { "command": "npx", "args": ["-y", "github:firmion-labs/firmion-mcp#v0.1.1"] }
   }
 }
 ```
@@ -19,14 +19,14 @@ You need Node.js 22.18 or newer. Put this in the MCP config of your client:
 For Claude Code:
 
 ```sh
-claude mcp add firmion -- npx -y github:firmion-labs/firmion-mcp#v0.1.0
+claude mcp add firmion -- npx -y github:firmion-labs/firmion-mcp#v0.1.1
 ```
 
 ## The tools
 
 | Tool | What it does |
 |---|---|
-| `charter_test` | Replays past hourly prices with your limits and paper money |
+| `charter_test` | Replays past hourly prices with your limits. No money moves |
 | `stock_prices` | Reads the newest price, and the change in 24 hours and 7 days |
 | `check_order` | Gives each order the answer pass, cut or refuse |
 
@@ -34,14 +34,14 @@ Ask your agent, for example: "Test a charter with NVDAx and SPYx and a largest p
 
 ```
 NVDAx, SPYx · position 20% · day 3% · fire 8%
-2026-12-02 00:00 to 2027-01-01 00:00 UTC, paper money
+2026-12-02 11:00 to 2027-01-01 11:00 UTC, replay of past prices
 
-Your firm      $9,888 from $10,000, deepest fall 3.6%
-Buy and hold   $9,169, deepest fall 15.8%
-Orders         14, cost $83, refused 25
-Trend          lost $100
-Dip            made $10, holds $1,958 of NVDAx
-Calm           lost $22, holds $2,044 of SPYx
+Your firm      $9,918 from $10,000, deepest fall 1.8%
+Buy and hold   $9,288, deepest fall 15.4%
+Orders         11, cost $64, refused 52
+Trend          lost $30
+Dip            made $72
+Calm           lost $124, holds $1,632 of SPYx
 ```
 
 The newest decisions come after these lines.

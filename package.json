@@ -1,6 +1,6 @@
 {
   "name": "firmion-mcp",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "A read-only MCP server for the charter test, hourly prices and order checks of Firmion.",
   "license": "Apache-2.0",
   "author": "Firmion",
@@ -42,7 +42,7 @@
     "backtest"
   ],
   "dependencies": {
-    "firmion-desk": "github:firmion-labs/firmion-desk#v0.1.0",
+    "firmion-desk": "github:firmion-labs/firmion-desk#v0.1.1",
     "firmion-prices": "github:firmion-labs/firmion-prices#v0.1.0",
     "firmion-risk": "github:firmion-labs/firmion-risk#v0.1.0"
   },
