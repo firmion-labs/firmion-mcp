@@ -1,0 +1,53 @@
+{
+  "name": "firmion-mcp",
+  "version": "0.1.0",
+  "description": "A read-only MCP server for the charter test, hourly prices and order checks of Firmion.",
+  "license": "Apache-2.0",
+  "author": "Firmion",
+  "type": "module",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "bin": {
+    "firmion-mcp": "dist/cli.js"
+  },
+  "files": [
+    "dist",
+    "src"
+  ],
+  "sideEffects": false,
+  "engines": {
+    "node": ">=22.18"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.build.json",
+    "typecheck": "tsc --noEmit",
+    "test": "node --test tests/*.test.ts",
+    "prepare": "npm run build"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/firmion-labs/firmion-mcp.git"
+  },
+  "keywords": [
+    "mcp",
+    "ai-agents",
+    "xstocks",
+    "risk",
+    "backtest"
+  ],
+  "dependencies": {
+    "firmion-desk": "github:firmion-labs/firmion-desk#v0.1.0",
+    "firmion-prices": "github:firmion-labs/firmion-prices#v0.1.0",
+    "firmion-risk": "github:firmion-labs/firmion-risk#v0.1.0"
+  },
+  "devDependencies": {
+    "@types/node": "26.1.1",
+    "typescript": "5.9.3"
+  }
+}
